@@ -34,7 +34,7 @@
         "@commitlint/cli": "^21.2.4",
         "@commitlint/config-conventional": "^21.2.4",
         "@tailwindcss/vite": "^4.3.4",
-        "@tauri-apps/cli": "^2.12.6",
+        "@tauri-apps/cli": "^2.13.1",
         "@tsconfig/node26": "^26.0.1",
         "@types/node": "^26.6.12",
         "@vitejs/plugin-vue": "^6.1.1",
